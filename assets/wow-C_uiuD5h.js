@@ -1,0 +1,1 @@
+const e="/portafolio2026/assets/wow.min-Bc4E77Gg.js";function o(){const t=document.createElement("script");t.src=e,t.onload=()=>{new window.WOW({boxClass:"wow",animateClass:"animate__animated",offset:100,mobile:!0,live:!0}).init()},document.head.appendChild(t)}export{o as default};
