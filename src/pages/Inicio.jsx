@@ -16,10 +16,10 @@ export default function Inicio() {
               <span className="nombre-der">Velazquez</span>
             </h1>
             <div className="grid-x">
-              <div className="cell small-7">
+              <div className="cell small-12 large-7">
                 <h2 >Desarrollador Web</h2>
               </div>
-              <div className="cell small-5 text-center">
+              <div className="cell small-12 large-5 text-center">
                 <a
                   target="_blank"
                   href="https://api.whatsapp.com/send/?phone=12318334109&text&type=phone_number&app_absent=0"
@@ -46,7 +46,7 @@ export default function Inicio() {
 
             {/* Aquí van las tarjetas proyectos  */}
             <div className="grid-x grid-margin-x">
-              <div className="cell small-4 proyecto_card">
+              <div className="cell small-12 medium-6 large-4 proyecto_card">
                 <div>
                   <img src={import.meta.env.BASE_URL + "img/proyecto1.png"} alt="App Escolar" />
                 </div>
@@ -101,7 +101,7 @@ export default function Inicio() {
                   </div>
                 </div>
               </div>
-              <div className="cell small-4 proyecto_card">
+              <div className="cell small-12 medium-6 large-4 proyecto_card">
                 <div>
                   <img src={import.meta.env.BASE_URL + "img/proyecto2.png"} />
                 </div>
@@ -156,7 +156,7 @@ export default function Inicio() {
                   </div>
                 </div>
               </div>
-              <div className="cell small-4 proyecto_card">
+              <div className="cell small-12 medium-6 large-4 proyecto_card">
                 <div>
                   <img src={import.meta.env.BASE_URL + "img/proyecto3.png"} />
                 </div>
@@ -223,10 +223,10 @@ export default function Inicio() {
         <section className="formacion" id="formacion">
           <div className="grid-container" >
             <div className="grid-x">
-              <div className="cell small-5">
+              <div className="cell small-12 large-5">
                 <h3>Formación y Experiencia</h3>
               </div>
-              <div className="cell small-7">
+              <div className="cell small-12 large-7">
                 <ul>
                   <li>
                     <h5>Desarrollo Web HTML5, CSS3, JS AJAX PHP y MySQL</h5>
@@ -263,7 +263,7 @@ export default function Inicio() {
         <section className="plataformas">
           <div className="grid-container" >
             <div className="grid-x">
-              <div className="cell small-6">
+              <div className="cell small-12 large-6">
                 <div className="grid-x grid-margin-y">
                   <div className="cell small-6 large-6">
                     <a target="_blank" href="https://github.com/angelMonzter">
@@ -321,7 +321,7 @@ export default function Inicio() {
                   </div>
                 </div>
               </div>
-              <div className="cell small-6">
+              <div className="cell small-12 large-6">
                 <h3>Otras Plataformas</h3>
                 <p>Otras plataformas y herramientas, compartiendo código en GitHub, creando demos en CodePen y desplegando aplicaciones en Netlify para experimentar y aprender nuevas tecnologías.</p>
               </div>
@@ -333,13 +333,13 @@ export default function Inicio() {
         <section className="colaborar" id="contacto">
           <div className="grid-container" >
             <div className="grid-x grid-margin-x">
-              <div className="text-center small-12">
+              <div className="cell text-center small-12">
                 <h3>¿Listo para Colaborar?</h3>
                 <p>
                     Siempre estoy abierto a nuevas colaboraciones y proyectos interesantes. Si quieres trabajar juntos o simplemente charlar sobre desarrollo web, no dudes en escribirme.
                 </p>
               </div>
-              <div className="cell small-6">
+              <div className="cell small-12 large-6">
                 <a href="mailto:angelvelazquez301@hotmail.com" target="_blank">
                   <div className="card_colaborar">
                     <div>
@@ -354,7 +354,7 @@ export default function Inicio() {
                   </div>
                 </a>
               </div>
-              <div className="cell small-6">
+              <div className="cell small-12 large-6">
                 <a
                   target="_blank"
                   href="https://www.linkedin.com/in/angel-efren-albarran-velazquez-72ab1b15a/"

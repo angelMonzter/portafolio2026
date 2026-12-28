@@ -21,7 +21,7 @@ export default function Proyectos() {
               <h3>Experiencias de desarrollo</h3>
             </div>
             <div className="grid-x grid-margin-x">
-              <div className="cell small-4 proyecto_card">
+              <div className="cell small-12 medium-6 large-4 proyecto_card">
                 <div>
                   <img src={import.meta.env.BASE_URL + "img/proyecto1.png"} />
                 </div>
@@ -76,7 +76,7 @@ export default function Proyectos() {
                   </div>
                 </div>
               </div>
-              <div className="cell small-4 proyecto_card">
+              <div className="cell small-12 medium-6 large-4 proyecto_card">
                 <div>
                   <img src={import.meta.env.BASE_URL + "img/proyecto2.png"} />
                 </div>
@@ -131,7 +131,7 @@ export default function Proyectos() {
                   </div>
                 </div>
               </div>
-              <div className="cell small-4 proyecto_card">
+              <div className="cell small-12 medium-6 large-4 proyecto_card">
                 <div>
                   <img src={import.meta.env.BASE_URL + "img/proyecto3.png"} />
                 </div>
@@ -189,7 +189,7 @@ export default function Proyectos() {
             </div>
 
             <div className="grid-x grid-margin-x">
-              <div className="cell small-4 proyecto_card">
+              <div className="cell small-12 medium-6 large-4 proyecto_card">
                 <div>
                   <img src={import.meta.env.BASE_URL + "img/proyecto4.png"} />
                 </div>
@@ -243,7 +243,7 @@ export default function Proyectos() {
                   </div>
                 </div>
               </div>
-              <div className="cell small-4 proyecto_card">
+              <div className="cell small-12 medium-6 large-4 proyecto_card">
                 <div>
                   <img src={import.meta.env.BASE_URL + "img/proyecto5.png"} />
                 </div>
@@ -298,7 +298,7 @@ export default function Proyectos() {
                   </div>
                 </div>
               </div>
-              <div className="cell small-4 proyecto_card">
+              <div className="cell small-12 medium-6 large-4 proyecto_card">
                 <div>
                   <img src={import.meta.env.BASE_URL + "img/proyecto6.png"} />
                 </div>

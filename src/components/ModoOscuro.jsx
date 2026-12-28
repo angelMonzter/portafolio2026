@@ -19,9 +19,11 @@ export default function ModoOscuro() {
 
   return (
     <div className="modo-oscuro-container">
-      <span id="modoOscuroBtn" onClick={mostrarPopup}>
-        <i className="fa-solid fa-moon"></i>
-      </span>
+      <button type="button" aria-label="Modo oscuro" id="modoOscuroBtn" onClick={mostrarPopup}>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M21 14.2A9.5 9.5 0 0 1 9.8 3 9.5 9.5 0 1 0 21 14.2Z" />
+        </svg>
+      </button>
 
       {visible && (
         <div id="popupModoOscuro" className="popup-mostrar">

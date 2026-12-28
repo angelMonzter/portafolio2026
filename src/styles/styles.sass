@@ -571,3 +571,237 @@ $colors_svg: $svg-1, $svg-2, $svg-3, $svg-4, $svg-5, $svg-6, $svg-7, $svg-8
   100%
     opacity: 0
     transform: translateY(20px)
+
+// Adaptación a pantallas pequeñas y tabletas
+html
+  scroll-padding-top: 72px
+
+#modoOscuroBtn
+  color: white
+  min-width: 44px
+  min-height: 44px
+  svg
+    margin-top: 20px
+
+.popup-mostrar
+  max-width: calc(100% - 40px)
+
+.banner .banner_content
+  width: 100%
+  h1.nombre span
+    font-size: min(9vw, 7.5rem)
+  h2
+    font-size: min(5rem, 5.2vw)
+
+.stack_proyecto .card_stack
+  height: auto
+  min-height: 160px
+  overflow-wrap: anywhere
+  p
+    margin: 0
+
+.banner_proyecto .img_proyecto p
+  top: auto
+  bottom: 0
+  margin: 0
+
+@media (max-width: 1199px)
+  .grid-container
+    padding-inline: clamp(1rem, 4vw, 2rem)
+  .proyectos .proyecto_card
+    padding: 16px
+    display: flex
+    flex-direction: column
+    .content_card
+      flex: 1
+      p
+        min-height: 0
+    ul
+      display: flex
+      flex-wrap: wrap
+      gap: 6px
+      li
+        margin: 0
+        padding: 3px 10px
+        font-size: .9rem
+    .footer_card
+      margin-top: 12px
+      align-items: center
+      div
+        width: auto
+        span
+          display: flex
+      a
+        display: inline-flex
+        align-items: center
+        justify-content: center
+        min-width: 44px
+        min-height: 44px
+
+@media (max-width: 1023px)
+  .banner:not(.banner_general)
+    height: auto
+    min-height: 100vh
+    min-height: 100svh
+    padding-block: 110px 60px
+    text-align: center
+    .banner_content
+      h1.nombre
+        flex-wrap: wrap
+        gap: 0 .22em
+        line-height: 1.12
+        letter-spacing: .02em
+        font-size: min(14vw, 6.5rem)
+        span
+          font-size: inherit
+        .nombre-der
+          width: 100%
+        .nombre-slash
+          padding: 0
+          transform: none
+      h2
+        margin: 20px 0 30px
+        font-size: clamp(1.5rem, 6vw, 2.5rem)
+        color: #91a9d5
+      a
+        top: 0
+        display: inline-block
+        width: min(100%, 280px)
+        padding: 12px
+      .arrow
+        top: 0
+        margin-top: 48px
+  .banner_general
+    height: auto!important
+    padding: 130px 0 48px
+    h1
+      font-size: clamp(2rem, 10vw, 4rem)!important
+      margin: 0
+  .proyectos, .formacion, .plataformas, .colaborar, .stack_proyecto, .descripcion_proyecto
+    padding-block: 48px
+    h3
+      font-size: clamp(1.75rem, 6vw, 2.5rem)
+      line-height: 1.15
+      margin: 0 0 20px
+  .proyectos
+    .proyecto_card
+      margin-top: 18px
+    .ver_proyectos
+      margin-top: 32px
+      a
+        display: inline-block
+        padding: 12px
+        width: min(100%, 320px)
+  .formacion ul li
+    padding-left: 44px
+    margin-bottom: 24px
+    &:last-child
+      margin-bottom: 0
+  .plataformas
+    height: auto
+    text-align: center
+    .grid-container > .grid-x
+      flex-direction: column-reverse
+    a
+      display: flex
+      flex-direction: column
+      align-items: center
+      span
+        font-size: 1.3rem
+    lord-icon
+      top: 0
+  .colaborar .card_colaborar
+    padding: 16px
+    margin-top: 16px
+    gap: 8px
+    align-items: center
+    p
+      display: flex
+      align-items: center
+      gap: 12px
+      span
+        margin: 0
+        overflow-wrap: anywhere
+      i, img
+        flex: none
+  .banner_proyecto
+    padding: 126px 0 40px
+    .resumen_proyecto
+      h2
+        font-size: clamp(2rem, 8vw, 2.5rem)
+        line-height: 1.12
+      p
+        font-size: 1.2rem
+        line-height: 1.45
+        padding: 0
+    .datos_proyecto
+      row-gap: 12px
+      .cell
+        width: 50%
+        padding-right: 8px
+        overflow-wrap: anywhere
+      strong
+        font-size: 1rem
+    .botones_proyecto
+      display: flex
+      flex-wrap: wrap
+      gap: 10px
+      a
+        margin: 0
+        text-align: center
+        padding: 11px
+        flex: 1 1 126px
+    .img_proyecto
+      img
+        margin-top: 28px
+        width: 100%
+      p
+        position: static
+        background: transparent
+        margin-top: 8px
+  .stack_proyecto .card_stack
+    padding: 14px 8px
+    height: calc(100% - 20px)
+  .descripcion_proyecto h5
+    margin-top: 24px
+
+@media (max-width: 639px)
+  html
+    scroll-padding-top: 96px
+  header.navegacion
+    .grid-x
+      align-items: center
+      justify-content: space-between
+    h2
+      margin: 0
+      font-size: 1.6rem
+    #modoOscuroBtn svg
+      margin: 0
+    nav.cell
+      order: 1
+      width: 100%
+      ul
+        display: flex
+        justify-content: space-between
+        margin: 0!important
+        li
+          padding: 0
+          a
+            display: flex
+            align-items: center
+            min-height: 44px
+            font-size: clamp(.875rem, 4vw, 1rem)
+  .proyectos .proyecto_card:hover img
+    transform: none
+  .colaborar .card_colaborar
+    padding: 12px
+  footer h2
+    font-size: 1.4rem
+
+@media (max-height: 500px)
+  header.navegacion
+    position: absolute
+  html
+    scroll-padding-top: 0
+  .banner:not(.banner_general) .banner_content .arrow
+    display: none
