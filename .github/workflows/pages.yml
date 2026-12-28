@@ -1,26 +1,22 @@
 name: Publicar portafolio
 on:
   push:
-    branches: [main]
-  workflow_dispatch:
+    branches: [portafolio-react]
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  publicar:
+  compilar:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -29,8 +25,44 @@ jobs:
       - run: npm run build
         env:
           PAGES_BASE: /${{ github.event.repository.name }}/
+      - run: test -s dist/index.html && test -s dist/proyectos/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+
+  publicar:
+    needs: compilar
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: sitio
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: paquete
+      - name: Actualizar gh-pages sin reescribir su historial
+        run: |
+          git -C sitio rm -rq -- .
+          tar -xf paquete/artifact.tar -C sitio
+          cd sitio
+          test -s index.html
+          touch .nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Publicar React desde $GITHUB_SHA"
+            git push origin HEAD:gh-pages
+          fi
+      # Los pushes con GITHUB_TOKEN no activan otra compilación de Pages.
       - id: deploy
         uses: actions/deploy-pages@v4
